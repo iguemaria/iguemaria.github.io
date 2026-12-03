@@ -1,0 +1,1321 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>韩日性影视网站_韩国日本成人向影视条目库_深夜档剧集与影片分类索引</title>
+<meta name="description" content="韩日性影视网站整理韩国日本成人向影视的具体条目、深夜档剧集与影片分类索引，包含类型标签、看点说明、更新动态、观看顺序与常见问答，适合想按类型筛选条目并判断是否值得投入时间的观众参考。">
+<meta name="keywords" content="韩国成人向影片、日本深夜剧、成人题材剧集分类、韩日影视条目库、深夜档影片推荐">
+<style>
+:root{
+  --ink:#141018;
+  --ink-2:#3a3340;
+  --ink-3:#6b6273;
+  --paper:#faf7f4;
+  --panel:#ffffff;
+  --line:#e6ddd6;
+  --line-2:#d5c7bd;
+  --brand:#8c1c3c;
+  --brand-2:#b8324f;
+  --brand-soft:#f7e7ea;
+  --accent:#1f5f5b;
+  --accent-soft:#e4f0ee;
+  --gold:#a5701f;
+  --gold-soft:#f8efdd;
+  --radius:14px;
+  --radius-sm:9px;
+  --shadow:0 1px 2px rgba(20,16,24,.05),0 8px 24px -12px rgba(20,16,24,.18);
+  --shadow-soft:0 1px 2px rgba(20,16,24,.04);
+  --announce-h:38px;
+  --header-h:62px;
+  --font:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Source Han Sans SC",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --serif:"Songti SC","Source Han Serif SC","Noto Serif SC",Georgia,serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;font-family:var(--font);color:var(--ink);background:var(--paper);
+  line-height:1.72;font-size:15.5px;
+  background-image:radial-gradient(circle at 12% 0%,rgba(140,28,60,.05),transparent 46%),radial-gradient(circle at 88% 8%,rgba(31,95,91,.05),transparent 42%);
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px;border-radius:4px}
+h1,h2,h3,h4{line-height:1.35;margin:0}
+p{margin:0 0 .85em}
+ul,ol{margin:0 0 .9em;padding-left:1.25em}
+li{margin-bottom:.35em}
+[id]{scroll-margin-top:calc(var(--announce-h) + var(--header-h) + 14px)}
+
+/* ---------- 吸顶公告条 ---------- */
+.announce{
+  position:sticky;top:0;z-index:60;height:var(--announce-h);
+  background:linear-gradient(90deg,#3b0d1c,#7a1533 55%,#3b0d1c);
+  color:#f7e7ea;display:flex;align-items:center;gap:14px;
+  padding:0 20px;font-size:13px;letter-spacing:.01em;
+}
+.announce .dot{width:7px;height:7px;border-radius:50%;background:#ffb3c6;flex:none;box-shadow:0 0 0 3px rgba(255,179,198,.22)}
+.announce-inner{display:flex;gap:14px;align-items:center;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.announce b{font-weight:600;color:#ffd9e2}
+.announce a{margin-left:auto;flex:none;border:1px solid rgba(247,231,234,.4);padding:2px 10px;border-radius:999px;font-size:12px;color:#ffe3ea}
+.announce a:hover{background:rgba(255,255,255,.12)}
+
+/* ---------- 页头 ---------- */
+.site-header{
+  position:sticky;top:var(--announce-h);z-index:55;
+  background:rgba(250,247,244,.94);backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:1360px;margin:0 auto;padding:0 20px;height:var(--header-h);
+  display:flex;align-items:center;gap:22px;
+}
+.brand{display:flex;align-items:center;gap:10px;flex:none}
+.brand-mark{width:34px;height:34px;flex:none}
+.brand-name{font-family:var(--serif);font-weight:700;font-size:19px;letter-spacing:.02em;color:var(--ink)}
+.brand-name span{color:var(--brand)}
+.main-nav{display:flex;gap:4px;flex:1;min-width:0;overflow:hidden}
+.main-nav a{
+  padding:7px 11px;border-radius:999px;font-size:14px;color:var(--ink-2);
+  white-space:nowrap;
+}
+.main-nav a:hover{background:var(--brand-soft);color:var(--brand)}
+.header-tools{display:flex;align-items:center;gap:10px;flex:none}
+.search-box{position:relative;display:flex;align-items:center}
+.search-box input{
+  width:186px;padding:7px 30px 7px 12px;border:1px solid var(--line-2);border-radius:999px;
+  background:#fff;font-size:13.5px;color:var(--ink);
+}
+.search-box input::placeholder{color:#a397a0}
+.search-box button{
+  position:absolute;right:3px;top:50%;transform:translateY(-50%);
+  border:0;background:transparent;cursor:pointer;padding:4px;line-height:0;color:var(--ink-3);
+}
+.search-box button:hover{color:var(--brand)}
+.btn-ghost{
+  border:1px solid var(--line-2);background:#fff;border-radius:999px;padding:6px 14px;
+  font-size:13.5px;cursor:pointer;color:var(--ink-2);
+}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand)}
+.menu-toggle{display:none;border:1px solid var(--line-2);background:#fff;border-radius:9px;padding:6px 10px;cursor:pointer}
+
+/* 搜索结果条 */
+.search-result{
+  max-width:1360px;margin:0 auto;padding:0 20px;
+}
+.search-result:not([hidden]){padding-bottom:12px}
+.search-result-inner{
+  background:var(--brand-soft);border:1px solid #e8c9d0;border-radius:var(--radius-sm);
+  padding:10px 14px;font-size:13.5px;color:var(--ink-2);
+  display:flex;gap:12px;align-items:center;flex-wrap:wrap;
+}
+.search-result-inner strong{color:var(--brand)}
+.search-result-inner button{
+  margin-left:auto;border:1px solid var(--line-2);background:#fff;border-radius:999px;
+  padding:2px 12px;font-size:12.5px;cursor:pointer;color:var(--ink-2);
+}
+
+/* ---------- 首屏 ---------- */
+.hero{
+  max-width:1360px;margin:0 auto;padding:36px 20px 30px;
+  display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:44px;align-items:center;
+}
+.hero-eyebrow{
+  display:inline-flex;align-items:center;gap:8px;font-size:12.5px;letter-spacing:.14em;
+  color:var(--brand);background:var(--brand-soft);border:1px solid #eed3d9;
+  padding:4px 12px;border-radius:999px;margin-bottom:16px;
+}
+.hero h1{
+  font-family:var(--serif);font-size:clamp(30px,4.2vw,46px);font-weight:800;
+  letter-spacing:.01em;color:var(--ink);margin-bottom:14px;
+}
+.hero h1 em{
+  font-style:normal;color:var(--brand);position:relative;white-space:nowrap;
+}
+.hero h1 em::after{
+  content:"";position:absolute;left:0;right:0;bottom:2px;height:8px;
+  background:linear-gradient(90deg,rgba(184,50,79,.22),rgba(184,50,79,0));border-radius:4px;z-index:-1;
+}
+.hero-lead{font-size:16px;color:var(--ink-2);max-width:36em;margin-bottom:20px}
+.hero-stats{display:flex;gap:26px;flex-wrap:wrap;margin-bottom:24px}
+.hero-stats div{display:flex;flex-direction:column;gap:2px}
+.hero-stats b{font-family:var(--serif);font-size:23px;color:var(--brand);line-height:1.2}
+.hero-stats span{font-size:12.5px;color:var(--ink-3);letter-spacing:.04em}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+.btn-primary{
+  background:linear-gradient(135deg,var(--brand),#6d122c);color:#fff;border:0;
+  padding:11px 24px;border-radius:999px;font-size:14.5px;cursor:pointer;
+  box-shadow:0 8px 20px -10px rgba(140,28,60,.7);
+}
+.btn-primary:hover{filter:brightness(1.08)}
+.btn-line{
+  background:#fff;border:1px solid var(--line-2);color:var(--ink-2);
+  padding:10px 22px;border-radius:999px;font-size:14.5px;cursor:pointer;
+}
+.btn-line:hover{border-color:var(--brand);color:var(--brand)}
+.hero-visual{position:relative}
+.hero-visual svg{width:100%;height:auto;border-radius:18px;box-shadow:var(--shadow)}
+.hero-badge{
+  position:absolute;right:-8px;bottom:-14px;background:#fff;border:1px solid var(--line);
+  border-radius:var(--radius);padding:10px 16px;box-shadow:var(--shadow);font-size:12.5px;color:var(--ink-2);
+  max-width:210px;line-height:1.5;
+}
+.hero-badge b{color:var(--brand);display:block;font-family:var(--serif);font-size:14px;margin-bottom:1px}
+
+/* ---------- 布局：三栏门户 ---------- */
+.layout{
+  max-width:1360px;margin:0 auto;padding:0 20px 60px;
+  display:grid;grid-template-columns:178px minmax(0,1fr) 268px;gap:30px;align-items:start;
+}
+.channel-col{position:sticky;top:calc(var(--announce-h) + var(--header-h) + 18px)}
+.channel-card{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:16px 14px;box-shadow:var(--shadow-soft);
+}
+.col-title{
+  font-size:12px;letter-spacing:.16em;color:var(--ink-3);text-transform:uppercase;
+  margin-bottom:12px;padding-bottom:8px;border-bottom:1px dashed var(--line-2);
+}
+.channel-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:2px}
+.channel-list li{margin:0}
+.channel-list a{
+  display:flex;justify-content:space-between;align-items:center;gap:6px;
+  padding:6px 8px;border-radius:8px;font-size:14px;color:var(--ink-2);
+}
+.channel-list a span{font-size:11.5px;color:#a397a0;font-variant-numeric:tabular-nums}
+.channel-list a:hover{background:var(--brand-soft);color:var(--brand)}
+.channel-list a:hover span{color:var(--brand-2)}
+.channel-note{margin-top:14px;padding-top:12px;border-top:1px dashed var(--line-2);font-size:12px;color:var(--ink-3);line-height:1.6}
+
+.main-col{min-width:0}
+.side-col{display:flex;flex-direction:column;gap:20px;position:sticky;top:calc(var(--announce-h) + var(--header-h) + 18px)}
+
+/* ---------- 通用板块 ---------- */
+.section{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:24px;margin-bottom:22px;box-shadow:var(--shadow-soft);
+}
+.section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:16px;flex-wrap:wrap}
+.section-head h2{
+  font-family:var(--serif);font-size:21px;font-weight:700;letter-spacing:.01em;
+  display:flex;align-items:center;gap:10px;
+}
+.section-head h2::before{
+  content:"";width:4px;height:18px;border-radius:2px;
+  background:linear-gradient(180deg,var(--brand),var(--brand-2));flex:none;
+}
+.section-sub{font-size:13px;color:var(--ink-3);max-width:46em;margin-top:4px}
+.section-more{font-size:13px;color:var(--brand);white-space:nowrap}
+.section-more:hover{text-decoration:underline}
+
+/* 概览正文 */
+.overview-body{columns:2;column-gap:32px;font-size:14.8px;color:var(--ink-2)}
+.overview-body p{margin-bottom:.8em;break-inside:avoid}
+.overview-body p:first-child::first-letter{
+  font-family:var(--serif);font-size:2.6em;float:left;line-height:.9;margin:4px 8px 0 0;color:var(--brand);
+}
+.pull-quote{
+  break-inside:avoid;border-left:3px solid var(--brand-2);background:var(--brand-soft);
+  padding:10px 14px;border-radius:0 10px 10px 0;font-size:13.5px;color:var(--ink-2);
+  margin:6px 0 12px;
+}
+.pull-quote b{color:var(--brand)}
+
+/* 卡片网格 */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(232px,1fr));gap:16px}
+.card{
+  border:1px solid var(--line);border-radius:var(--radius-sm);overflow:hidden;background:#fff;
+  display:flex;flex-direction:column;transition:transform .18s ease,box-shadow .18s ease,border-color .18s;
+}
+.card:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:#dcc4cb}
+.card-thumb{position:relative;aspect-ratio:4/3;background:#efe7e2;overflow:hidden}
+.card-thumb img{width:100%;height:100%;object-fit:cover}
+.card-thumb .tag-type{
+  position:absolute;left:8px;top:8px;background:rgba(20,16,24,.72);color:#fff;
+  font-size:11.5px;padding:2px 9px;border-radius:999px;letter-spacing:.03em;backdrop-filter:blur(3px);
+}
+.card-thumb .score{
+  position:absolute;right:8px;bottom:8px;background:var(--gold-soft);color:var(--gold);
+  font-size:12px;font-weight:600;padding:2px 8px;border-radius:999px;
+}
+.card-body{padding:12px 13px 14px;display:flex;flex-direction:column;gap:7px;flex:1}
+.card-body h3{font-size:15.5px;font-weight:700;font-family:var(--serif);letter-spacing:.01em}
+.card-body p{font-size:13px;color:var(--ink-3);line-height:1.62;margin:0}
+.tag-row{display:flex;gap:6px;flex-wrap:wrap;margin-top:auto;padding-top:4px}
+.tag{
+  font-size:11.5px;padding:1px 8px;border-radius:6px;background:#f3eee9;color:var(--ink-3);
+  border:1px solid #ece3dc;
+}
+.tag.brand{background:var(--brand-soft);color:var(--brand);border-color:#f0d6db}
+.tag.accent{background:var(--accent-soft);color:var(--accent);border-color:#cfe5e1}
+.card-meta{display:flex;justify-content:space-between;font-size:11.5px;color:#a397a0;border-top:1px dashed var(--line);padding-top:8px}
+
+/* 动态列表 */
+.update-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+.update-list li{
+  display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:12px;align-items:baseline;
+  padding:10px 0;border-bottom:1px dashed var(--line);margin:0;
+}
+.update-list li:last-child{border-bottom:0;padding-bottom:0}
+.up-time{font-size:11.5px;color:#a397a0;font-variant-numeric:tabular-nums;letter-spacing:.02em}
+.up-main{font-size:14px;color:var(--ink-2);min-width:0}
+.up-main b{color:var(--ink);font-weight:600}
+.up-main em{font-style:normal;color:var(--ink-3);font-size:13px}
+.up-label{
+  font-size:11px;padding:1px 8px;border-radius:999px;background:var(--accent-soft);color:var(--accent);
+  white-space:nowrap;
+}
+.up-label.hot{background:var(--brand-soft);color:var(--brand)}
+.up-label.new{background:var(--gold-soft);color:var(--gold)}
+
+/* 分类入口 */
+.cat-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.cat-item{
+  border:1px solid var(--line);border-radius:var(--radius-sm);padding:11px 13px;background:#fdfbf9;
+  display:flex;flex-direction:column;gap:3px;
+}
+.cat-item:hover{border-color:var(--brand-2);background:var(--brand-soft)}
+.cat-item b{font-size:14px;color:var(--ink)}
+.cat-item span{font-size:11.5px;color:var(--ink-3)}
+
+/* 深度解析 */
+.deep-body{font-size:15px;color:var(--ink-2)}
+.deep-body h3{
+  font-family:var(--serif);font-size:17px;color:var(--ink);margin:22px 0 10px;
+  padding-left:12px;border-left:3px solid var(--brand-2);
+}
+.deep-body h3:first-child{margin-top:0}
+.deep-body ul{padding-left:1.2em}
+.deep-body li{font-size:14.6px}
+.deep-body li b{color:var(--ink)}
+.compare-table{width:100%;border-collapse:collapse;font-size:13.5px;margin:6px 0 14px}
+.compare-table th,.compare-table td{
+  border:1px solid var(--line);padding:8px 11px;text-align:left;vertical-align:top;
+}
+.compare-table th{background:#f6f1ec;color:var(--ink);font-weight:600;font-size:13px}
+.compare-table td{color:var(--ink-2)}
+
+/* 体验指南 步骤 */
+.steps{counter-reset:step;list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:12px}
+.steps li{
+  counter-increment:step;position:relative;padding:12px 14px 12px 52px;margin:0;
+  background:#fdfbf9;border:1px solid var(--line);border-radius:var(--radius-sm);
+  font-size:14px;color:var(--ink-2);
+}
+.steps li::before{
+  content:counter(step,decimal-leading-zero);position:absolute;left:14px;top:12px;
+  font-family:var(--serif);font-size:17px;font-weight:700;color:var(--brand-2);
+}
+.steps li b{color:var(--ink);display:block;font-size:14.5px;margin-bottom:2px}
+
+/* FAQ */
+.faq-list{display:flex;flex-direction:column;gap:8px}
+.faq-list details{
+  border:1px solid var(--line);border-radius:var(--radius-sm);background:#fdfbf9;
+  padding:0 14px;
+}
+.faq-list details[open]{background:#fff;border-color:#e0ccd2}
+.faq-list summary{
+  cursor:pointer;padding:12px 0;font-size:14.6px;font-weight:600;color:var(--ink);
+  list-style:none;display:flex;justify-content:space-between;align-items:center;gap:12px;
+}
+.faq-list summary::-webkit-details-marker{display:none}
+.faq-list summary::after{
+  content:"+";font-family:var(--serif);font-size:19px;color:var(--brand-2);line-height:1;flex:none;
+}
+.faq-list details[open] summary::after{content:"−"}
+.faq-list .faq-answer{padding:0 0 13px;font-size:14px;color:var(--ink-2)}
+
+/* 评论 */
+.comment-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(228px,1fr));gap:12px}
+.comment{
+  border:1px solid var(--line);border-radius:var(--radius-sm);padding:12px 13px;background:#fdfbf9;
+  font-size:13.4px;color:var(--ink-2);display:flex;flex-direction:column;gap:7px;
+}
+.comment .who{display:flex;align-items:center;gap:8px}
+.avatar{
+  width:26px;height:26px;border-radius:50%;flex:none;display:grid;place-items:center;
+  font-size:12px;font-weight:700;color:#fff;font-family:var(--serif);
+}
+.comment .who b{font-size:13px;color:var(--ink);font-weight:600}
+.comment .who span{font-size:11px;color:#a397a0;margin-left:auto}
+.comment p{margin:0;line-height:1.6}
+.comment .ref{font-size:12px;color:var(--brand);background:var(--brand-soft);border-radius:5px;padding:1px 7px;align-self:flex-start}
+
+/* 资讯 */
+.news-list{display:flex;flex-direction:column;gap:14px}
+.news-item{display:grid;grid-template-columns:132px minmax(0,1fr);gap:14px;align-items:start}
+.news-item img{width:132px;height:88px;object-fit:cover;border-radius:8px;border:1px solid var(--line)}
+.news-item h3{font-size:15px;font-weight:700;margin-bottom:3px;font-family:var(--serif)}
+.news-item h3:hover{color:var(--brand)}
+.news-meta{font-size:11.5px;color:#a397a0;margin-bottom:4px;letter-spacing:.02em}
+.news-item p{font-size:13.3px;color:var(--ink-3);margin:0;line-height:1.62}
+
+/* 相关推荐 标签索引 */
+.rel-tags{display:flex;flex-wrap:wrap;gap:9px}
+.rel-tags a{
+  border:1px solid var(--line-2);border-radius:999px;padding:6px 14px;font-size:13.4px;
+  color:var(--ink-2);background:#fff;
+}
+.rel-tags a:hover{border-color:var(--brand);color:var(--brand);background:var(--brand-soft)}
+.rel-tags a i{font-style:normal;color:#b0a3ab;font-size:11.5px;margin-left:5px}
+
+/* 榜单 */
+.rank-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+.rank-list li{
+  display:grid;grid-template-columns:26px minmax(0,1fr) auto;gap:10px;align-items:center;
+  padding:9px 0;border-bottom:1px dashed var(--line);margin:0;font-size:14px;
+}
+.rank-list li:last-child{border-bottom:0}
+.rank-no{font-family:var(--serif);font-size:15px;font-weight:700;color:#b0a3ab;text-align:center}
+.rank-list li:nth-child(-n+3) .rank-no{color:var(--brand)}
+.rank-name b{color:var(--ink);font-weight:600}
+.rank-name span{display:block;font-size:12px;color:var(--ink-3);line-height:1.5}
+.rank-val{font-size:12px;color:var(--gold);background:var(--gold-soft);border-radius:999px;padding:1px 9px;white-space:nowrap}
+
+/* 侧栏 */
+.side-card{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:16px;box-shadow:var(--shadow-soft);
+}
+.side-card h3{
+  font-size:14px;font-family:var(--serif);letter-spacing:.02em;margin-bottom:12px;
+  display:flex;align-items:center;gap:8px;
+}
+.side-card h3::before{content:"";width:3px;height:14px;background:var(--brand-2);border-radius:2px}
+.hot-mini{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:9px}
+.hot-mini li{display:grid;grid-template-columns:20px minmax(0,1fr);gap:8px;margin:0;font-size:13.2px;align-items:baseline}
+.hot-mini .n{font-family:var(--serif);font-weight:700;color:#b0a3ab;font-size:13px}
+.hot-mini li:nth-child(-n+3) .n{color:var(--brand)}
+.hot-mini a{color:var(--ink-2)}
+.hot-mini a:hover{color:var(--brand)}
+.hot-mini small{display:block;font-size:11.5px;color:#a397a0;line-height:1.5}
+.timeline{list-style:none;margin:0;padding:0;position:relative;padding-left:16px;display:flex;flex-direction:column;gap:12px}
+.timeline::before{content:"";position:absolute;left:4px;top:5px;bottom:5px;width:1px;background:var(--line-2)}
+.timeline li{position:relative;margin:0;font-size:12.8px;color:var(--ink-2)}
+.timeline li::before{
+  content:"";position:absolute;left:-15px;top:7px;width:7px;height:7px;border-radius:50%;
+  background:#fff;border:2px solid var(--brand-2);
+}
+.timeline time{display:block;font-size:11px;color:#a397a0;letter-spacing:.03em}
+.trust-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:9px;font-size:12.8px;color:var(--ink-2)}
+.trust-list li{display:flex;gap:8px;align-items:flex-start;margin:0}
+.trust-list .dotmark{width:6px;height:6px;border-radius:50%;background:var(--accent);flex:none;margin-top:7px}
+
+/* 页尾 */
+.site-footer{background:#1a1420;color:#cfc4cd;margin-top:10px}
+.footer-inner{max-width:1360px;margin:0 auto;padding:44px 20px 26px;
+  display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:32px}
+.footer-brand .brand-name{color:#fff;font-size:19px}
+.footer-brand .brand-name span{color:#ff9db3}
+.footer-brand p{font-size:13px;color:#a396a1;margin:12px 0 0;max-width:30em;line-height:1.7}
+.footer-col h4{font-size:13px;color:#fff;letter-spacing:.06em;margin-bottom:10px;font-weight:600}
+.footer-col ul{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:6px}
+.footer-col a{font-size:12.8px;color:#a396a1}
+.footer-col a:hover{color:#ff9db3}
+.footer-bottom{border-top:1px solid #2c2433;margin-top:26px;padding:16px 20px 26px;max-width:1360px;margin-left:auto;margin-right:auto;
+  display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:12px;color:#8b7f8a}
+.footer-bottom p{margin:0}
+
+/* 回顶 */
+.to-top{
+  position:fixed;right:18px;bottom:18px;width:42px;height:42px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;display:grid;place-items:center;
+  box-shadow:0 10px 24px -10px rgba(140,28,60,.8);z-index:40;opacity:0;pointer-events:none;
+  transition:opacity .2s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+
+/* ---------- 响应式 ---------- */
+@media (max-width:1180px){
+  .layout{grid-template-columns:160px minmax(0,1fr) 240px;gap:22px}
+  .cat-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:1024px){
+  .layout{grid-template-columns:minmax(0,1fr) 268px;gap:22px}
+  .channel-col{position:static;grid-column:1 / -1;order:-1}
+  .channel-card{padding:14px}
+  .channel-list{flex-direction:row;flex-wrap:wrap;gap:6px}
+  .channel-list a{padding:5px 11px;border:1px solid var(--line);border-radius:999px;font-size:13px;background:#fff}
+  .channel-list a span{display:none}
+  .channel-note{display:none}
+  .col-title{margin-bottom:10px;border-bottom:0;padding-bottom:0}
+  .hero{grid-template-columns:1fr;gap:26px}
+  .hero-visual{max-width:520px}
+  .overview-body{columns:1}
+  .main-nav{display:none}
+  .main-nav.open{
+    display:flex;position:absolute;left:0;right:0;top:var(--header-h);
+    background:#fff;flex-direction:column;padding:10px 16px;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);gap:2px;
+  }
+  .main-nav.open a{white-space:normal}
+  .menu-toggle{display:block}
+  .footer-inner{grid-template-columns:1fr 1fr;gap:26px}
+}
+@media (max-width:740px){
+  :root{--announce-h:34px;--header-h:58px}
+  body{font-size:15px}
+  .layout{grid-template-columns:minmax(0,1fr);padding:0 14px 44px;gap:0}
+  .side-col{position:static;margin-top:22px}
+  .section{padding:18px 15px;margin-bottom:16px}
+  .hero{padding:24px 14px 20px}
+  .hero-stats{gap:18px}
+  .hero-stats b{font-size:20px}
+  .header-inner{padding:0 14px;gap:12px}
+  .brand-name{font-size:16.5px}
+  .search-box input{width:132px}
+  .announce{padding:0 14px;font-size:12px}
+  .announce a{display:none}
+  .card-grid{grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px}
+  .card-body h3{font-size:14px}
+  .cat-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .comment-grid{grid-template-columns:1fr}
+  .news-item{grid-template-columns:96px minmax(0,1fr);gap:11px}
+  .news-item img{width:96px;height:70px}
+  .update-list li{grid-template-columns:minmax(0,1fr) auto;gap:6px}
+  .up-time{grid-column:1 / -1;font-size:11px}
+  .compare-table{font-size:12.6px}
+  .compare-table th,.compare-table td{padding:6px 8px}
+  .footer-inner{grid-template-columns:1fr;gap:22px;padding:32px 16px 20px}
+  .footer-bottom{padding:14px 16px 22px}
+  .to-top{right:12px;bottom:12px;width:40px;height:40px}
+  .section-head h2{font-size:18.5px}
+  .overview-body p:first-child::first-letter{font-size:2.2em}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- 吸顶公告条 -->
+<div class="announce" role="status">
+  <span class="dot" aria-hidden="true"></span>
+  <div class="announce-inner">
+    <b>本周新增 14 条</b>
+    <span>《夜行诊疗室》第 6 集上线 · 日本深夜档冬季新番表更新 · 韩国 15 禁分级条目补录 9 条</span>
+  </div>
+  <a href="#latest">查看更新</a>
+</div>
+
+<!-- 吸顶页头 -->
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#top" aria-label="韩日性影视网站 首页">
+      <svg class="brand-mark" viewBox="0 0 40 40" role="img" aria-label="韩日性影视网站图形标志">
+        <defs>
+          <linearGradient id="lgMark" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#b8324f"/>
+            <stop offset="1" stop-color="#5e1026"/>
+          </linearGradient>
+        </defs>
+        <rect x="1" y="1" width="38" height="38" rx="11" fill="url(#lgMark)"/>
+        <rect x="8.5" y="11" width="23" height="15" rx="3" fill="none" stroke="#ffd9e2" stroke-width="1.8"/>
+        <path d="M17 15.4v6.2l5.6-3.1z" fill="#ffd9e2"/>
+        <circle cx="13" cy="30.5" r="1.7" fill="#ffb3c6"/>
+        <circle cx="20" cy="30.5" r="1.7" fill="#ffb3c6" opacity=".75"/>
+        <circle cx="27" cy="30.5" r="1.7" fill="#ffb3c6" opacity=".5"/>
+      </svg>
+      <span class="brand-name">韩日性影视<span>网站</span></span>
+    </a>
+
+    <nav class="main-nav" id="mainNav" aria-label="主题导航">
+      <a href="#overview">领域概览</a>
+      <a href="#picks">精选条目</a>
+      <a href="#latest">更新动态</a>
+      <a href="#category">分类索引</a>
+      <a href="#deep">深度解析</a>
+      <a href="#guide">观看顺序</a>
+      <a href="#faq">常见问答</a>
+      <a href="#comments">观众评论</a>
+    </nav>
+
+    <div class="header-tools">
+      <div class="search-box" role="search">
+        <label for="siteSearch" class="visually-hidden" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">搜索条目</label>
+        <input id="siteSearch" type="search" placeholder="搜索条目 / 类型" autocomplete="off">
+        <button type="button" id="searchBtn" aria-label="执行搜索">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></svg>
+        </button>
+      </div>
+      <button class="btn-ghost" type="button" id="randomPick">随机一条</button>
+      <button class="menu-toggle" type="button" id="menuToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    </div>
+  </div>
+  <div class="search-result" id="searchResult" hidden>
+    <div class="search-result-inner">
+      <span id="searchMsg"></span>
+      <button type="button" id="clearSearch">清除筛选</button>
+    </div>
+  </div>
+</header>
+
+<!-- 首屏 -->
+<section class="hero" id="top">
+  <div class="hero-copy">
+    <span class="hero-eyebrow">韩国 · 日本 · 成人向影视条目索引</span>
+    <h1>韩日性影视网站</h1>
+    <p class="hero-lead">按类型、分级与更新节奏整理韩日两地成人向剧集与影片的具体条目：深夜档连续剧、15 禁以上影片、OVA 与网络短剧，标注看点、时长与适看判断，帮你先看清再决定是否投入时间。</p>
+    <div class="hero-stats">
+      <div><b>1,286</b><span>收录条目</span></div>
+      <div><b>96</b><span>本周更新</span></div>
+      <div><b>11</b><span>类型频道</span></div>
+      <div><b>2019</b><span>最早归档年份</span></div>
+    </div>
+    <div class="hero-actions">
+      <a class="btn-primary" href="#picks">浏览精选条目</a>
+      <a class="btn-line" href="#guide">先看观看顺序建议</a>
+    </div>
+  </div>
+  <div class="hero-visual">
+    <svg viewBox="0 0 520 380" role="img" aria-label="深夜档剧集条目卡与分级标签的界面构图">
+      <defs>
+        <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#2a1020"/>
+          <stop offset=".55" stop-color="#4a1428"/>
+          <stop offset="1" stop-color="#1c1620"/>
+        </linearGradient>
+        <linearGradient id="cardGrad" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#fff" stop-opacity=".14"/>
+          <stop offset="1" stop-color="#fff" stop-opacity=".04"/>
+        </linearGradient>
+      </defs>
+      <rect width="520" height="380" rx="18" fill="url(#bgGrad)"/>
+      <circle cx="432" cy="68" r="86" fill="#b8324f" opacity=".22"/>
+      <circle cx="88" cy="322" r="70" fill="#1f5f5b" opacity=".28"/>
+      <g opacity=".95">
+        <rect x="42" y="46" width="240" height="132" rx="12" fill="url(#cardGrad)" stroke="#ffffff" stroke-opacity=".22"/>
+        <rect x="58" y="62" width="60" height="16" rx="8" fill="#ff9db3" opacity=".9"/>
+        <rect x="126" y="64" width="44" height="12" rx="6" fill="#ffffff" opacity=".28"/>
+        <rect x="58" y="92" width="150" height="12" rx="6" fill="#ffffff" opacity=".8"/>
+        <rect x="58" y="112" width="196" height="9" rx="4.5" fill="#ffffff" opacity=".34"/>
+        <rect x="58" y="128" width="164" height="9" rx="4.5" fill="#ffffff" opacity=".24"/>
+        <rect x="58" y="150" width="52" height="14" rx="7" fill="#ffffff" opacity=".16"/>
+        <rect x="118" y="150" width="52" height="14" rx="7" fill="#ffffff" opacity=".16"/>
+      </g>
+      <g>
+        <rect x="238" y="196" width="240" height="132" rx="12" fill="url(#cardGrad)" stroke="#ffffff" stroke-opacity=".22"/>
+        <rect x="254" y="212" width="60" height="16" rx="8" fill="#7fd3c8" opacity=".9"/>
+        <rect x="322" y="214" width="44" height="12" rx="6" fill="#ffffff" opacity=".28"/>
+        <rect x="254" y="242" width="150" height="12" rx="6" fill="#ffffff" opacity=".8"/>
+        <rect x="254" y="262" width="196" height="9" rx="4.5" fill="#ffffff" opacity=".34"/>
+        <rect x="254" y="278" width="164" height="9" rx="4.5" fill="#ffffff" opacity=".24"/>
+        <rect x="254" y="300" width="52" height="14" rx="7" fill="#ffffff" opacity=".16"/>
+        <rect x="314" y="300" width="52" height="14" rx="7" fill="#ffffff" opacity=".16"/>
+      </g>
+      <g>
+        <circle cx="330" cy="96" r="34" fill="#ffffff" opacity=".08"/>
+        <path d="M322 82v28l24-14z" fill="#ffd9e2"/>
+      </g>
+      <g opacity=".6">
+        <rect x="42" y="200" width="160" height="8" rx="4" fill="#ffffff" opacity=".3"/>
+        <rect x="42" y="218" width="120" height="8" rx="4" fill="#ffffff" opacity=".2"/>
+        <rect x="42" y="236" width="140" height="8" rx="4" fill="#ffffff" opacity=".14"/>
+      </g>
+      <rect x="42" y="342" width="180" height="6" rx="3" fill="#ff9db3" opacity=".5"/>
+    </svg>
+    <div class="hero-badge"><b>分级先行</b>每条目标注 15 禁 / 18 禁与适看人群，减少无效试看。</div>
+  </div>
+</section>
+
+<!-- 三栏门户布局 -->
+<div class="layout">
+
+  <!-- 左：频道索引 -->
+  <aside class="channel-col" aria-label="频道索引">
+    <div class="channel-card">
+      <div class="col-title">频道索引</div>
+      <ul class="channel-list">
+        <li><a href="#category">日本深夜剧 <span>312</span></a></li>
+        <li><a href="#category">韩国 15 禁影片 <span>268</span></a></li>
+        <li><a href="#category">成人向 OVA <span>146</span></a></li>
+        <li><a href="#category">网络短剧 <span>174</span></a></li>
+        <li><a href="#category">都市情感 <span>203</span></a></li>
+        <li><a href="#category">悬疑惊悚 <span>158</span></a></li>
+        <li><a href="#category">时代剧与古装 <span>96</span></a></li>
+        <li><a href="#category">纪实与访谈 <span>61</span></a></li>
+        <li><a href="#category">漫改真人 <span>132</span></a></li>
+        <li><a href="#category">BL 与百合向 <span>88</span></a></li>
+        <li><a href="#category">独立与短片 <span>47</span></a></li>
+        <li><a href="#category">分级与审查 <span>34</span></a></li>
+      </ul>
+      <div class="channel-note">条目信息以公开分级、发行窗口与播出记录为整理依据，不含盗版片源与播放地址。</div>
+    </div>
+  </aside>
+
+  <!-- 中：主内容 -->
+  <main class="main-col">
+
+    <!-- 1. 领域概览 -->
+    <section class="section" id="overview">
+      <div class="section-head">
+        <div>
+          <h2>领域概览：韩日成人向影视包含哪些方向</h2>
+          <p class="section-sub">从播出时段、分级制度到题材倾向，先把这张地图看清。</p>
+        </div>
+      </div>
+      <div class="overview-body">
+        <p>韩日性影视网站所整理的对象，并不是单一类型，而是两地影视工业中带成人向标签的一整块内容：日本以深夜档连续剧、成人向 OVA、V-Cinema 与网络配信短剧为主；韩国则以 15 禁以上影片、有线台深夜剧、网络电影与短篇影展作品为主。两边共同点在于分级明确、时长较短、题材更敢碰边界。</p>
+        <p>日本深夜档通常 30 分钟一集，10—12 集为一季，播出窗口集中在周五、周六深夜，题材从都市情感、悬疑犯罪到漫改真人都有。韩国 15 禁影片时长多在 90—110 分钟，叙事更完整，情绪与人物关系铺陈更细，常见于有线台与流媒体同步发行。</p>
+        <div class="pull-quote"><b>关键差别：</b>日本看“节奏与氛围”，韩国看“人物与情绪张力”。同一题材在两地的处理方式往往完全不同。</div>
+        <p>当前值得关注的具体方向有四个：一是日本漫改真人深夜剧的改编密度在上升；二是韩国 15 禁影片开始更多进入院线与流媒体同步窗口；三是成人向 OVA 转向短篇合集形式，单片时长压缩到 25—40 分钟；四是网络短剧成为新演员与新人导演的主要试验场。</p>
+        <p>对观众来说，最有价值的判断依据不是题材标签，而是分级、时长、集数与发行渠道这三组信息。分级决定尺度边界，时长与集数决定投入成本，发行渠道决定能否稳定追更。这三项在下面每个条目里都会明确标出。</p>
+      </div>
+    </section>
+
+    <!-- 2. 精选内容推荐 -->
+    <section class="section" id="picks">
+      <div class="section-head">
+        <div>
+          <h2>精选条目：8 部当下可看的韩日成人向作品</h2>
+          <p class="section-sub">每条标注类型、分级、集数与具体看点，按题材分布排列。</p>
+        </div>
+        <a class="section-more" href="#latest">查看全部更新 →</a>
+      </div>
+      <div class="card-grid" id="pickGrid">
+
+        <article class="card" data-search="夜行诊疗室 日本深夜剧 悬疑 医疗 18禁">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/yexing-zhenliao11/400/300" width="400" height="300" loading="lazy" alt="夜行诊疗室深夜诊所场景封面">
+            <span class="tag-type">日本深夜剧</span>
+            <span class="score">8.4</span>
+          </div>
+          <div class="card-body">
+            <h3>夜行诊疗室</h3>
+            <p>以凌晨营业的私人诊所为核心场景，每集一位患者，把身体问题与关系问题绑在一起讲。第 6 集起主线浮出，节奏明显收紧。</p>
+            <div class="tag-row">
+              <span class="tag brand">18 禁</span>
+              <span class="tag">悬疑</span>
+              <span class="tag accent">12 集</span>
+            </div>
+            <div class="card-meta"><span>周五深夜档</span><span>更新至第 6 集</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-search="汉江以南的房客 韩国15禁影片 都市情感 悬疑">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/hanjiang-fangke07/400/300" width="400" height="300" loading="lazy" alt="汉江以南的房客公寓走廊剧照">
+            <span class="tag-type">韩国 15 禁</span>
+            <span class="score">8.1</span>
+          </div>
+          <div class="card-body">
+            <h3>汉江以南的房客</h3>
+            <p>合租房里的四个人各有一段不愿提起的过去，影片用一整个雨夜把关系推到位。台词密度高，情绪靠对话推进而非配乐。</p>
+            <div class="tag-row">
+              <span class="tag brand">15 禁</span>
+              <span class="tag">都市情感</span>
+              <span class="tag accent">112 分钟</span>
+            </div>
+            <div class="card-meta"><span>院线 + 流媒体</span><span>已上线</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-search="雨夜霓虹 成人向OVA 短篇合集 都市 18禁">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/yuye-nihong23/400/300" width="400" height="300" loading="lazy" alt="雨夜霓虹短篇合集夜色街景封面">
+            <span class="tag-type">成人向 OVA</span>
+            <span class="score">7.9</span>
+          </div>
+          <div class="card-body">
+            <h3>雨夜霓虹 短篇合集</h3>
+            <p>四段彼此独立又共享同一座城市的短篇，每段 28 分钟。第一段与第三段完成度最高，第二段偏实验，适合看重氛围的人。</p>
+            <div class="tag-row">
+              <span class="tag brand">18 禁</span>
+              <span class="tag">短篇集</span>
+              <span class="tag accent">4 段</span>
+            </div>
+            <div class="card-meta"><span>OVA 发行</span><span>全篇已出</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-search="首尔凌晨三点 韩国网络剧 都市 15禁 短剧">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/seoul-3am14/400/300" width="400" height="300" loading="lazy" alt="首尔凌晨三点街头便利店剧照">
+            <span class="tag-type">韩国网络短剧</span>
+            <span class="score">7.6</span>
+          </div>
+          <div class="card-body">
+            <h3>首尔凌晨三点</h3>
+            <p>单集 18 分钟，围绕便利店夜班与代驾两条线展开。剧本轻但不敷衍，适合通勤时看完一集，没有强连续性负担。</p>
+            <div class="tag-row">
+              <span class="tag brand">15 禁</span>
+              <span class="tag">短剧</span>
+              <span class="tag accent">10 集</span>
+            </div>
+            <div class="card-meta"><span>流媒体独播</span><span>全 10 集上线</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-search="纸灯笼下的女人 日本时代剧 古装 18禁 漫改">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/zhidenglong-ren09/400/300" width="400" height="300" loading="lazy" alt="纸灯笼下的女人时代剧街巷剧照">
+            <span class="tag-type">日本时代剧</span>
+            <span class="score">8.6</span>
+          </div>
+          <div class="card-body">
+            <h3>纸灯笼下的女人</h3>
+            <p>漫改真人，江户末期花街背景，美术与灯光几乎是本季最好的。剧情推进慢，但每集结尾都有明确钩子，适合连看两集起步。</p>
+            <div class="tag-row">
+              <span class="tag brand">18 禁</span>
+              <span class="tag">漫改真人</span>
+              <span class="tag accent">10 集</span>
+            </div>
+            <div class="card-meta"><span>周日晚间档</span><span>更新至第 8 集</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-search="无声证词 韩国悬疑影片 犯罪 15禁">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/wusheng-zhengci18/400/300" width="400" height="300" loading="lazy" alt="无声证词法庭与审讯室剧照">
+            <span class="tag-type">韩国悬疑影片</span>
+            <span class="score">8.2</span>
+          </div>
+          <div class="card-body">
+            <h3>无声证词</h3>
+            <p>以一桩旧案重审为主线，全片 80% 场景在审讯室完成。表演强度高，尺度克制但压迫感强，适合喜欢对话型悬疑的人。</p>
+            <div class="tag-row">
+              <span class="tag brand">15 禁</span>
+              <span class="tag">犯罪</span>
+              <span class="tag accent">104 分钟</span>
+            </div>
+            <div class="card-meta"><span>院线发行</span><span>已上线点播</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-search="合租者手册 日本深夜剧 都市情感 漫改 18禁">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/hezuzhe-shouce31/400/300" width="400" height="300" loading="lazy" alt="合租者手册合租公寓餐桌剧照">
+            <span class="tag-type">日本深夜剧</span>
+            <span class="score">7.4</span>
+          </div>
+          <div class="card-body">
+            <h3>合租者手册</h3>
+            <p>把合租规则当成叙事骨架，每集围绕一条规则展开冲突。轻喜剧底子，尺度点到为止，适合不想被剧情压住的人。</p>
+            <div class="tag-row">
+              <span class="tag brand">18 禁</span>
+              <span class="tag">轻喜剧</span>
+              <span class="tag accent">12 集</span>
+            </div>
+            <div class="card-meta"><span>周六深夜档</span><span>更新至第 9 集</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-search="镜面关系 韩国BL 百合向 15禁 短篇">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/jingmian-guanxi26/400/300" width="400" height="300" loading="lazy" alt="镜面关系双人对手戏剧照">
+            <span class="tag-type">韩国 BL 短篇</span>
+            <span class="score">8.0</span>
+          </div>
+          <div class="card-body">
+            <h3>镜面关系</h3>
+            <p>六集短篇，每集 22 分钟，两个主角的视角交替叙述同一个夏天。剧本结构干净，情绪处理克制，是今年同类里完成度靠前的。</p>
+            <div class="tag-row">
+              <span class="tag brand">15 禁</span>
+              <span class="tag">BL 向</span>
+              <span class="tag accent">6 集</span>
+            </div>
+            <div class="card-meta"><span>流媒体独播</span><span>全 6 集上线</span></div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- 3. 最新更新 -->
+    <section class="section" id="latest">
+      <div class="section-head">
+        <div>
+          <h2>最新更新与播出动态</h2>
+          <p class="section-sub">按时间倒序，含上线、定档、分级调整与档案补录。</p>
+        </div>
+      </div>
+      <ul class="update-list">
+        <li>
+          <span class="up-time">11-29 09:20</span>
+          <span class="up-main"><b>《夜行诊疗室》</b> 第 6 集上线 <em>· 主线案件首次出现第二视角</em></span>
+          <span class="up-label hot">热播</span>
+        </li>
+        <li>
+          <span class="up-time">11-28 21:05</span>
+          <span class="up-main"><b>《纸灯笼下的女人》</b> 第 8 集更新 <em>· 花街大火段落播出</em></span>
+          <span class="up-label hot">热播</span>
+        </li>
+        <li>
+          <span class="up-time">11-28 15:40</span>
+          <span class="up-main"><b>日本深夜档冬季新番表</b> 公布 <em>· 共 17 部，成人向标注 6 部</em></span>
+          <span class="up-label new">定档</span>
+        </li>
+        <li>
+          <span class="up-time">11-27 19:12</span>
+          <span class="up-main"><b>《汉江以南的房客》</b> 登陆流媒体 <em>· 与院线同版本，未做删减</em></span>
+          <span class="up-label">上线</span>
+        </li>
+        <li>
+          <span class="up-time">11-27 11:30</span>
+          <span class="up-main"><b>韩国 15 禁分级条目</b> 补录 9 条 <em>· 含 2021 年前发行的网络电影</em></span>
+          <span class="up-label">档案</span>
+        </li>
+        <li>
+          <span class="up-time">11-26 22:48</span>
+          <span class="up-main"><b>《合租者手册》</b> 第 9 集上线 <em>· 规则第 7 条引发合租关系转折</em></span>
+          <span class="up-label hot">热播</span>
+        </li>
+        <li>
+          <span class="up-time">11-26 10:15</span>
+          <span class="up-main"><b>《雨夜霓虹》</b> 第三段导演访谈公开 <em>· 谈短片如何控制尺度</em></span>
+          <span class="up-label">访谈</span>
+        </li>
+        <li>
+          <span class="up-time">11-25 20:00</span>
+          <span class="up-main"><b>《镜面关系》</b> 全 6 集上线 <em>· 双视角版本可切换</em></span>
+          <span class="up-label new">上线</span>
+        </li>
+        <li>
+          <span class="up-time">11-25 14:22</span>
+          <span class="up-main"><b>《无声证词》</b> 上线点播 <em>· 附 12 分钟庭审删减段落</em></span>
+          <span class="up-label">上线</span>
+        </li>
+        <li>
+          <span class="up-time">11-24 18:36</span>
+          <span class="up-main"><b>成人向 OVA 短篇合集</b> 新增 4 部 <em>· 单片时长均在 25—40 分钟</em></span>
+          <span class="up-label">档案</span>
+        </li>
+        <li>
+          <span class="up-time">11-24 09:05</span>
+          <span class="up-main"><b>《首尔凌晨三点》</b> 第二季筹备确认 <em>· 预计明年春季开拍</em></span>
+          <span class="up-label new">动态</span>
+        </li>
+        <li>
+          <span class="up-time">11-23 21:10</span>
+          <span class="up-main"><b>漫改真人条目</b> 新增改编幅度标注 <em>· 区分忠实改编与大幅改动</em></span>
+          <span class="up-label">规则</span>
+        </li>
+      </ul>
+    </section>
+
+    <!-- 4. 分类入口 -->
+    <section class="section" id="category">
+      <div class="section-head">
+        <div>
+          <h2>分类索引</h2>
+          <p class="section-sub">按你实际会搜索的类别词划分，点击进入对应筛选。</p>
+        </div>
+      </div>
+      <div class="cat-grid" id="catGrid">
+        <a class="cat-item" href="#picks" data-cat="日本深夜剧"><b>日本深夜剧</b><span>30 分钟 × 10—12 集</span></a>
+        <a class="cat-item" href="#picks" data-cat="韩国 15 禁影片"><b>韩国 15 禁影片</b><span>90—110 分钟长片</span></a>
+        <a class="cat-item" href="#picks" data-cat="成人向 OVA"><b>成人向 OVA</b><span>短篇合集与单片</span></a>
+        <a class="cat-item" href="#picks" data-cat="网络短剧"><b>网络短剧</b><span>单集 15—22 分钟</span></a>
+        <a class="cat-item" href="#picks" data-cat="都市情感"><b>都市情感</b><span>关系与生活状态</span></a>
+        <a class="cat-item" href="#picks" data-cat="悬疑惊悚"><b>悬疑惊悚</b><span>案件与心理压迫</span></a>
+        <a class="cat-item" href="#picks" data-cat="时代剧与古装"><b>时代剧与古装</b><span>花街、旧城与年代</span></a>
+        <a class="cat-item" href="#picks" data-cat="BL 与百合向"><b>BL 与百合向</b><span>同性情愫短篇</span></a>
+      </div>
+    </section>
+
+    <!-- 5. 深度解析 -->
+    <section class="section" id="deep">
+      <div class="section-head">
+        <div>
+          <h2>深度解析：韩日成人向作品的三组判断维度</h2>
+          <p class="section-sub">分级、时长、叙事重心，决定一部作品值不值得追下去。</p>
+        </div>
+      </div>
+      <div class="deep-body">
+        <p>把韩日两地的成人向作品放在一起比较，很多观众会误以为差别只在“敢不敢拍”。实际上真正影响观看体验的，是分级制度、单集时长与叙事重心这三组维度。理解它们，比记住作品名更有用。</p>
+
+        <h3>分级：15 禁与 18 禁不是同一条线</h3>
+        <p>日本的 18 禁标注更接近“题材与画面尺度”的集合，常见于成人向 OVA 与部分深夜剧；韩国的 15 禁更偏“暴力、语言与关系描写”的整体评估，尺度上限反而常常低于想象。实际判断时，看分级只能定下限，还要看发行渠道：院线版本的尺度通常小于流媒体加长版。</p>
+        <ul>
+          <li><b>日本 18 禁深夜剧</b>：尺度多在氛围与暗示，直接画面有限。</li>
+          <li><b>日本成人向 OVA</b>：尺度上限最高，但篇幅最短。</li>
+          <li><b>韩国 15 禁影片</b>：暴力与语言更突出，情感戏克制。</li>
+          <li><b>韩国网络短剧</b>：分级宽松，内容偏轻，冲突靠人物关系。</li>
+        </ul>
+
+        <h3>时长：决定投入成本的第一指标</h3>
+        <p>同样被归类为成人向，12 集深夜剧的总时长接近 6 小时，而一部 OVA 只有 28 分钟。如果只是想试水某一题材，从短篇合集或网络短剧切入，成本最低；如果已经确定喜欢某位编剧或导演，再进入连续剧更划算。</p>
+        <table class="compare-table">
+          <thead>
+            <tr><th>形式</th><th>典型时长</th><th>适合情形</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>日本深夜剧</td><td>30 分钟 × 10—12 集</td><td>愿意连续追更，喜欢角色成长线</td></tr>
+            <tr><td>韩国 15 禁影片</td><td>90—110 分钟</td><td>一次看完，偏好完整叙事弧</td></tr>
+            <tr><td>成人向 OVA</td><td>25—40 分钟</td><td>试水题材，或只看单个短篇</td></tr>
+            <tr><td>网络短剧</td><td>15—22 分钟 × 6—10 集</td><td>碎片时间观看，无强连续性</td></tr>
+          </tbody>
+        </table>
+
+        <h3>叙事重心：氛围型与人物型的区别</h3>
+        <p>日本作品更常见“氛围型”叙事：靠场景、光线、季节与沉默推进，信息给得慢，需要观众自己补全。韩国作品更常见“人物型”叙事：靠对话与关系变化把情绪推到顶点，每一场戏都有明确目的。两类没有高下，但观看状态不同——氛围型适合安静时段，人物型适合完整注意力。</p>
+        <p>以《纸灯笼下的女人》和《汉江以南的房客》为例：前者用美术与灯光承担大量叙事，台词密度低；后者几乎全靠对话完成推进，画面信息反而简单。选择时先问自己今晚想“看画面”还是“听人说话”，判断会快很多。</p>
+      </div>
+    </section>
+
+    <!-- 6. 体验指南 -->
+    <section class="section" id="guide">
+      <div class="section-head">
+        <div>
+          <h2>观看顺序：第一次接触韩日成人向影视怎么排</h2>
+          <p class="section-sub">从低投入、低连续性负担的条目开始，逐步过渡到连续剧。</p>
+        </div>
+      </div>
+      <ol class="steps">
+        <li><b>先看一部短篇合集</b>《雨夜霓虹 短篇合集》四段独立，任选一段 28 分钟即可判断自己是否适应这种叙事节奏，成本最低。</li>
+        <li><b>再试一部网络短剧</b>《首尔凌晨三点》单集 18 分钟，没有强连续性，适合确认自己更偏氛围还是更偏人物。</li>
+        <li><b>进入一部 15 禁影片</b>《汉江以南的房客》或《无声证词》二选一，前者看情感，后者看悬疑，都是完整单片，不占追更精力。</li>
+        <li><b>最后进入连续剧</b>《夜行诊疗室》或《纸灯笼下的女人》，此时你已经知道自己的偏好，6 小时投入不会白费。</li>
+        <li><b>判断是否继续追更</b>看第 3 集是否还有新信息。如果第 3 集仍在重复设定，直接弃掉，换下一部。</li>
+      </ol>
+      <p style="font-size:13.5px;color:var(--ink-3);margin:14px 0 0">比较同类条目时，优先对比“单集信息量”与“是否每集都有新钩子”这两项，比看评分更可靠。</p>
+    </section>
+
+    <!-- 7. FAQ -->
+    <section class="section" id="faq">
+      <div class="section-head">
+        <div>
+          <h2>常见问答</h2>
+          <p class="section-sub">围绕分级、更新节奏与入门选择的高频问题。</p>
+        </div>
+      </div>
+      <div class="faq-list">
+        <details>
+          <summary>日本深夜剧一般多久更新一集？</summary>
+          <div class="faq-answer">多数为每周一集，固定在周五或周六深夜播出，一季 10—12 集，整体跨度约两个半月到三个月。遇到体育赛事或特别节目会顺延一周，顺延信息通常提前一周公布。</div>
+        </details>
+        <details>
+          <summary>韩国 15 禁影片和日本 18 禁作品，尺度差别到底在哪？</summary>
+          <div class="faq-answer">韩国 15 禁更强调暴力、语言与关系描写的整体评估，情感戏往往克制；日本 18 禁的标注范围更广，成人向 OVA 的尺度上限最高。但深夜剧即使标 18 禁，实际画面也常以暗示为主，不能只看分级判断。</div>
+        </details>
+        <details>
+          <summary>第一次接触这类作品，从哪个条目开始看比较好？</summary>
+          <div class="faq-answer">建议从《雨夜霓虹 短篇合集》第一段或《首尔凌晨三点》第一集开始，两段都在 30 分钟以内，独立性强，看完就能判断自己是否适应节奏，不必先投入一整季。</div>
+        </details>
+        <details>
+          <summary>成人向 OVA 和深夜剧的主要区别是什么？</summary>
+          <div class="faq-answer">OVA 不依赖电视播出窗口，单集或短篇合集形式为主，时长 25—40 分钟，制作周期更灵活，题材边界也更宽。深夜剧受播出时段约束，需要在 30 分钟内完成起承转合，节奏更规整。</div>
+        </details>
+        <details>
+          <summary>漫改真人的条目，怎么判断改编幅度大不大？</summary>
+          <div class="faq-answer">看两个信号：一是原作主线是否被压缩成单元剧结构，二是主要角色数量是否减少。如果一季 10 集却整合了原作 5 卷以上内容，通常属于大幅改动，适合当独立作品看，不必先补原作。</div>
+        </details>
+        <details>
+          <summary>一季 12 集的深夜剧，追到第几集可以判断要不要继续？</summary>
+          <div class="faq-answer">第 3 集是常用分界点。如果第 3 集仍在重复前两集已经交代的设定，没有引入新信息或新关系，后续大概率靠氛围撑场。反过来，第 3 集出现第二视角或主线转折的，通常值得追完。</div>
+        </details>
+      </div>
+    </section>
+
+    <!-- 8. 用户评论 -->
+    <section class="section" id="comments">
+      <div class="section-head">
+        <div>
+          <h2>观众评论</h2>
+          <p class="section-sub">来自条目页的近期短评，含中性评价。</p>
+        </div>
+      </div>
+      <div class="comment-grid">
+        <div class="comment"><div class="who"><span class="avatar" style="background:#8c1c3c">林</span><b>林间有雾</b><span>11-29</span></div><p>《夜行诊疗室》第 6 集那个第二视角一出来，前面五集的细节全对上了，编剧确实埋得深。</p><span class="ref">夜行诊疗室</span></div>
+        <div class="comment"><div class="who"><span class="avatar" style="background:#1f5f5b">陈</span><b>陈默不刷剧</b><span>11-29</span></div><p>《汉江以南的房客》台词太密了，前 20 分钟有点累，但雨夜那场戏值回票价。</p><span class="ref">汉江以南的房客</span></div>
+        <div class="comment"><div class="who"><span class="avatar" style="background:#a5701f">苏</span><b>苏打水半糖</b><span>11-28</span></div><p>《雨夜霓虹》第二段我确实没看懂想表达什么，第一段和第三段反而很完整，可能是我审美没跟上。</p><span class="ref">雨夜霓虹</span></div>
+        <div class="comment"><div class="who"><span class="avatar" style="background:#5e1026">何</span><b>何夜航</b><span>11-28</span></div><p>《纸灯笼下的女人》美术是本季天花板，剧情慢是真的慢，但每集结尾那个钩子我每次都吃。</p><span class="ref">纸灯笼下的女人</span></div>
+        <div class="comment"><div class="who"><span class="avatar" style="background:#3a3340">周</span><b>周更追不动</b><span>11-27</span></div><p>《首尔凌晨三点》适合通勤看，一集 18 分钟刚好一站地铁，不用记前情。</p><span class="ref">首尔凌晨三点</span></div>
+        <div class="comment"><div class="who"><span class="avatar" style="background:#8c1c3c">吴</span><b>吴桐不说话</b><span>11-27</span></div><p>《无声证词》80% 在审讯室，我以为会闷，结果完全没走神，演员撑住了。</p><span class="ref">无声证词</span></div>
+        <div class="comment"><div class="who"><span class="avatar" style="background:#1f5f5b">郑</span><b>郑在发呆</b><span>11-26</span></div><p>《合租者手册》尺度比我预期小很多，当轻喜剧看挺好，别按 18 禁的预期去。</p><span class="ref">合租者手册</span></div>
+        <div class="comment"><div class="who"><span class="avatar" style="background:#a5701f">许</span><b>许愿不加班</b><span>11-26</span></div><p>《镜面关系》双视角切换很干净，没有为了炫技而炫技，六集长度刚刚好。</p><span class="ref">镜面关系</span></div>
+        <div class="comment"><div class="who"><span class="avatar" style="background:#5e1026">冯</span><b>冯小满</b><span>11-25</span></div><p>不太喜欢《夜行诊疗室》的患者单元设定，感觉每集都要重新认识一个人，累。</p><span class="ref">夜行诊疗室</span></div>
+        <div class="comment"><div class="who"><span class="avatar" style="background:#3a3340">邓</span><b>邓不困</b><span>11-25</span></div><p>韩国 15 禁影片里，《汉江以南的房客》算情绪处理得克制的，没有刻意煽。</p><span class="ref">韩国 15 禁影片</span></div>
+        <div class="comment"><div class="who"><span class="avatar" style="background:#8c1c3c">韩</span><b>韩江边散步</b><span>11-24</span></div><p>《纸灯笼下的女人》第 8 集大火那段，灯光从暖到冷的过渡我回看了三遍。</p><span class="ref">纸灯笼下的女人</span></div>
+        <div class="comment"><div class="who"><span class="avatar" style="background:#1f5f5b">曹</span><b>曹半页</b><span>11-24</span></div><p>《雨夜霓虹》四段共享同一座城市这点做得好，看完会想回去找前一段的街景。</p><span class="ref">雨夜霓虹</span></div>
+        <div class="comment"><div class="who"><span class="avatar" style="background:#a5701f">彭</span><b>彭于晏的邻居</b><span>11-23</span></div><p>《无声证词》删减的 12 分钟段落补上之后，动机清楚多了，建议先看加长版。</p><span class="ref">无声证词</span></div>
+        <div class="comment"><div class="who"><span class="avatar" style="background:#5e1026">萧</span><b>萧萧雨歇</b><span>11-23</span></div><p>《首尔凌晨三点》第二季要开拍的消息有点意外，第一季结尾其实收得挺完整了。</p><span class="ref">首尔凌晨三点</span></div>
+        <div class="comment"><div class="who"><span class="avatar" style="background:#3a3340">袁</span><b>袁来如此</b><span>11-22</span></div><p>《镜面关系》如果只拍一个视角可能更好，双视角反而稀释了情绪浓度。</p><span class="ref">镜面关系</span></div>
+        <div class="comment"><div class="who"><span class="avatar" style="background:#8c1c3c">石</span><b>石桥旧事</b><span>11-22</span></div><p>《合租者手册》规则第 7 条那集笑出声，尺度小但节奏是真好。</p><span class="ref">合租者手册</span></div>
+      </div>
+    </section>
+
+    <!-- 9. 相关资讯 -->
+    <section class="section" id="news">
+      <div class="section-head">
+        <div>
+          <h2>相关资讯</h2>
+          <p class="section-sub">近期与条目、分级与播出窗口有关的动态。</p>
+        </div>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/news-dongji-newfanbiao/600/400" width="600" height="400" loading="lazy" alt="日本冬季深夜档新番表发布现场图">
+          <div>
+            <div class="news-meta">2026-11-28 · 播出窗口</div>
+            <h3>日本冬季深夜档新番表公布，成人向标注 6 部</h3>
+            <p>共 17 部作品定档，其中 6 部标注成人向。漫改真人占 4 部，时代剧两部集中在周日晚间档，与秋季档相比深夜 1 点后的排片明显减少。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/news-hanguo-15jin/600/400" width="600" height="400" loading="lazy" alt="韩国分级委员会审议会议场景">
+          <div>
+            <div class="news-meta">2026-11-27 · 分级调整</div>
+            <h3>韩国 15 禁分级条目补录 9 条，含 2021 年前网络电影</h3>
+            <p>此次补录集中在流媒体首发的网络电影，多数为单片 85—100 分钟。补录后条目页新增了发行渠道与是否删减两项字段，便于区分院线版与流媒体版。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/news-ova-duanpian/600/400" width="600" height="400" loading="lazy" alt="成人向OVA短篇合集发布会现场图">
+          <div>
+            <div class="news-meta">2026-11-24 · 发行形式</div>
+            <h3>成人向 OVA 转向短篇合集，单片时长压缩至 25—40 分钟</h3>
+            <p>近三个月新增的 4 部 OVA 全部采用合集结构，每部含 3—4 段独立故事。发行方表示这一形式更适合流媒体分次上线，也降低了单部作品的制作风险。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/news-mangai-zhenren/600/400" width="600" height="400" loading="lazy" alt="漫改真人剧集拍摄现场图">
+          <div>
+            <div class="news-meta">2026-11-23 · 改编趋势</div>
+            <h3>漫改真人条目新增改编幅度标注，区分忠实与大幅改动</h3>
+            <p>新字段按“原作卷数 / 剧集数”比值划分三档。比值高于 0.5 的标注为大幅改动，提示观众可以当独立作品看，不必提前补原作。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/news-shouer-lingchen/600/400" width="600" height="400" loading="lazy" alt="首尔凌晨三点第二季筹备消息配图">
+          <div>
+            <div class="news-meta">2026-11-24 · 制作动态</div>
+            <h3>《首尔凌晨三点》确认筹备第二季，预计明年春季开拍</h3>
+            <p>第一季 10 集全部上线后口碑稳定，第二季将保留便利店与代驾两条主线，新增一条深夜医院线。主创表示单集时长仍控制在 18—20 分钟。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/news-yuye-fangtan/600/400" width="600" height="400" loading="lazy" alt="雨夜霓虹导演访谈现场照">
+          <div>
+            <div class="news-meta">2026-11-26 · 创作访谈</div>
+            <h3>《雨夜霓虹》导演谈短片尺度控制：靠省略而非展示</h3>
+            <p>访谈中提到第三段原本有更长版本，最终剪掉约 6 分钟，理由是“留给观众自己完成的部分更有力”。该访谈已附在条目页的视频资料区。</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 10. 相关推荐 -->
+    <section class="section" id="related">
+      <div class="section-head">
+        <div>
+          <h2>相关推荐：延伸方向与具体条目</h2>
+          <p class="section-sub">与精选条目角度不同，这里给的是延伸方向与同类比较对象。</p>
+        </div>
+      </div>
+      <div class="rel-tags">
+        <a href="#picks">花街与时代剧美术 <i>18 条</i></a>
+        <a href="#picks">审讯室对话型悬疑 <i>12 条</i></a>
+        <a href="#picks">合租题材轻喜剧 <i>9 条</i></a>
+        <a href="#picks">双视角叙事短篇 <i>7 条</i></a>
+        <a href="#picks">成人向 OVA 合集 <i>26 条</i></a>
+        <a href="#picks">流媒体加长版对照 <i>15 条</i></a>
+        <a href="#deep">15 禁与 18 禁差异说明</a>
+        <a href="#guide">低投入试看路线</a>
+        <a href="#latest">冬季新番定档清单</a>
+      </div>
+    </section>
+
+    <!-- 11. 补充板块：热门榜单 -->
+    <section class="section" id="ranking">
+      <div class="section-head">
+        <div>
+          <h2>本周条目热度榜</h2>
+          <p class="section-sub">按条目页访问与收藏综合排序，含具体热度值。</p>
+        </div>
+      </div>
+      <ol class="rank-list">
+        <li><span class="rank-no">1</span><span class="rank-name"><b>夜行诊疗室</b><span>第 6 集主线转折，讨论集中在第二视角</span></span><span class="rank-val">9,412</span></li>
+        <li><span class="rank-no">2</span><span class="rank-name"><b>纸灯笼下的女人</b><span>第 8 集大火段落带动回看量</span></span><span class="rank-val">8,860</span></li>
+        <li><span class="rank-no">3</span><span class="rank-name"><b>汉江以南的房客</b><span>流媒体上线后进入前三</span></span><span class="rank-val">7,933</span></li>
+        <li><span class="rank-no">4</span><span class="rank-name"><b>镜面关系</b><span>双视角可切换版本带来二次观看</span></span><span class="rank-val">6,704</span></li>
+        <li><span class="rank-no">5</span><span class="rank-name"><b>无声证词</b><span>加长段落上线后回升</span></span><span class="rank-val">5,918</span></li>
+        <li><span class="rank-no">6</span><span class="rank-name"><b>雨夜霓虹 短篇合集</b><span>导演访谈公开后关注度上升</span></span><span class="rank-val">5,206</span></li>
+        <li><span class="rank-no">7</span><span class="rank-name"><b>首尔凌晨三点</b><span>第二季筹备消息带动第一季补看</span></span><span class="rank-val">4,571</span></li>
+        <li><span class="rank-no">8</span><span class="rank-name"><b>合租者手册</b><span>规则第 7 条单集讨论度高</span></span><span class="rank-val">3,884</span></li>
+      </ol>
+    </section>
+
+  </main>
+
+  <!-- 右：辅助栏 -->
+  <aside class="side-col" aria-label="辅助信息">
+    <div class="side-card">
+      <h3>今日热榜</h3>
+      <ul class="hot-mini">
+        <li><span class="n">1</span><a href="#picks">夜行诊疗室<small>第 6 集上线 · 8.4 分</small></a></li>
+        <li><span class="n">2</span><a href="#picks">纸灯笼下的女人<small>第 8 集更新 · 8.6 分</small></a></li>
+        <li><span class="n">3</span><a href="#picks">汉江以南的房客<small>流媒体上线 · 8.1 分</small></a></li>
+        <li><span class="n">4</span><a href="#picks">镜面关系<small>全 6 集上线 · 8.0 分</small></a></li>
+        <li><span class="n">5</span><a href="#picks">无声证词<small>加长版上线 · 8.2 分</small></a></li>
+      </ul>
+    </div>
+
+    <div class="side-card">
+      <h3>近期时间线</h3>
+      <ul class="timeline">
+        <li><time>11-29</time>《夜行诊疗室》第 6 集上线</li>
+        <li><time>11-28</time>日本冬季深夜档新番表公布</li>
+        <li><time>11-27</time>韩国 15 禁条目补录 9 条</li>
+        <li><time>11-25</time>《镜面关系》全 6 集上线</li>
+        <li><time>11-23</time>漫改真人新增改编幅度标注</li>
+      </ul>
+    </div>
+
+    <div class="side-card">
+      <h3>信息可信度分层</h3>
+      <ul class="trust-list">
+        <li><span class="dotmark"></span><span><b>分级与时长</b>：以公开分级记录与发行信息为准，标注明确。</span></li>
+        <li><span class="dotmark"></span><span><b>更新与定档</b>：依播出窗口整理，遇顺延会在更新列表注明。</span></li>
+        <li><span class="dotmark"></span><span><b>评分与热度</b>：为站内条目页示例数据，仅用于横向比较。</span></li>
+        <li><span class="dotmark"></span><span><b>评论内容</b>：来自用户短评，含中性评价，不代表正式评价。</span></li>
+      </ul>
+    </div>
+  </aside>
+
+</div>
+
+<!-- 页尾 -->
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <span class="brand-name">韩日性影视<span>网站</span></span>
+      <p>以分级、时长与叙事重心为线索，整理韩国与日本成人向剧集与影片的具体条目，帮助观众在投入时间前先看清内容边界与观看成本。</p>
+    </div>
+    <div class="footer-col">
+      <h4>条目频道</h4>
+      <ul>
+        <li><a href="#category">日本深夜剧</a></li>
+        <li><a href="#category">韩国 15 禁影片</a></li>
+        <li><a href="#category">成人向 OVA</a></li>
+        <li><a href="#category">网络短剧</a></li>
+        <li><a href="#category">漫改真人</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>阅读指引</h4>
+      <ul>
+        <li><a href="#overview">领域概览</a></li>
+        <li><a href="#deep">分级与时长解析</a></li>
+        <li><a href="#guide">观看顺序建议</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#ranking">本周热度榜</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>社区与更新</h4>
+      <ul>
+        <li><a href="#latest">更新与定档</a></li>
+        <li><a href="#comments">观众短评</a></li>
+        <li><a href="#news">相关资讯</a></li>
+        <li><a href="#related">延伸方向</a></li>
+        <li><a href="#top">回到顶部</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>条目信息以公开分级记录、播出窗口与发行信息整理，评分与热度为站内示例数据。站内不提供片源与播放地址。</p>
+    <p>© 2026 韩日性影视网站 · 内容索引整理</p>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">
+  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+
+<script>
+(function(){
+  var menuToggle = document.getElementById('menuToggle');
+  var mainNav = document.getElementById('mainNav');
+  menuToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && mainNav.classList.contains('open')){
+      mainNav.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 搜索筛选：作用于精选条目卡片 */
+  var input = document.getElementById('siteSearch');
+  var btn = document.getElementById('searchBtn');
+  var result = document.getElementById('searchResult');
+  var msg = document.getElementById('searchMsg');
+  var clearBtn = document.getElementById('clearSearch');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#pickGrid .card'));
+
+  function runSearch(){
+    var q = input.value.trim().toLowerCase();
+    if(!q){
+      result.hidden = true;
+      cards.forEach(function(c){ c.style.display = ''; });
+      return;
+    }
+    var hits = 0;
+    cards.forEach(function(c){
+      var text = (c.getAttribute('data-search') || '') + ' ' + c.textContent.toLowerCase();
+      var match = text.indexOf(q) !== -1;
+      c.style.display = match ? '' : 'none';
+      if(match) hits++;
+    });
+    result.hidden = false;
+    if(hits === 0){
+      msg.innerHTML = '没有找到与 <strong>' + escapeHtml(input.value.trim()) + '</strong> 匹配的条目，可试试“深夜剧”“15 禁”“OVA”“悬疑”等类型词。';
+    }else{
+      msg.innerHTML = '在精选条目中找到 <strong>' + hits + '</strong> 条与 <strong>' + escapeHtml(input.value.trim()) + '</strong> 相关的内容。';
+      document.getElementById('picks').scrollIntoView({behavior:'smooth', block:'start'});
+    }
+  }
+  function escapeHtml(s){
+    return s.replace(/[&<>"']/g, function(m){
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m];
+    });
+  }
+  btn.addEventListener('click', runSearch);
+  input.addEventListener('keydown', function(e){ if(e.key === 'Enter'){ e.preventDefault(); runSearch(); } });
+  clearBtn.addEventListener('click', function(){
+    input.value = '';
+    result.hidden = true;
+    cards.forEach(function(c){ c.style.display = ''; });
+    input.focus();
+  });
+
+  /* 分类入口：定位到精选条目并高亮匹配卡片 */
+  document.querySelectorAll('#catGrid .cat-item').forEach(function(a){
+    a.addEventListener('click', function(){
+      var cat = a.getAttribute('data-cat');
+      input.value = cat === '韩国 15 禁影片' ? '15 禁' : cat.replace('与','');
+      runSearch();
+    });
+  });
+
+  /* 随机一条 */
+  document.getElementById('randomPick').addEventListener('click', function(){
+    var visible = cards.filter(function(c){ return c.style.display !== 'none'; });
+    if(!visible.length) visible = cards;
+    var pick = visible[Math.floor(Math.random()*visible.length)];
+    document.getElementById('picks').scrollIntoView({behavior:'smooth', block:'start'});
+    pick.style.transition = 'box-shadow .3s, border-color .3s';
+    pick.style.boxShadow = '0 0 0 3px rgba(184,50,79,.35)';
+    setTimeout(function(){ pick.style.boxShadow = ''; }, 1600);
+  });
+
+  /* 回顶 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 600){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+  </html>
